@@ -107,6 +107,15 @@
       "venue": "DKSK1",
       "fee": "✨Free",
       "registration link": "Walk In"
+    },
+    {
+      "date": "2026-12-12",
+      "event name": "BEYOND TECHNICAL SKILLS: ESSENTIAL SOFT SKILLS FOR FUTURE ENGINEERS",
+      "time": "10:00",
+      "end time": "12:00",
+      "venue": "Cisco Webex",
+      "fee": 2,
+      "registration link": "https://forms.gle/Dg5kGgpKJN5rWXUS9"
     }
   ]
 }
