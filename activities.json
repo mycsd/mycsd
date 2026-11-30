@@ -107,6 +107,15 @@
       "venue": "Cisco Webex",
       "fee": 2,
       "registration link": "https://forms.gle/Dg5kGgpKJN5rWXUS9"
+    },
+    {
+      "date": "2026-12-02",
+      "event name": "USMCEC Technical Presentation Workshop",
+      "time": "14:30",
+      "end time": "17:00",
+      "venue": "Online (Cisco Webex)",
+      "fee": 1,
+      "registration link": "https://forms.gle/tJV3ri4qjg2ECp6o6"
     }
   ]
 }
