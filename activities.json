@@ -1,15 +1,6 @@
 {
   "events": [
     {
-      "date": "2026-12-01",
-      "event name": "Beyond The Textbook: Engineering in Action!",
-      "time": "21:00",
-      "end time": "23:00",
-      "venue": "Microsoft Team (Online)",
-      "fee": 1,
-      "registration link": "https://forms.gle/5qwbr3MdM4bapbMq8"
-    },
-    {
       "date": "2026-12-02",
       "event name": "TURKSAT Orbital Frontier: Next-Gen Satellites & Space Infrastructure Talk",
       "time": "13:30",
