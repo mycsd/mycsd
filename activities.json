@@ -98,6 +98,15 @@
       "venue": "WEBEX Meeting",
       "fee": "2 (National CSD)",
       "registration link": "https://forms.gle/njyaymx8Xm9nyKX88"
+    },
+    {
+      "date": "2026-12-04",
+      "event name": "IEEE Online Workshop 1",
+      "time": "20:00",
+      "end time": "22:00",
+      "venue": "Webex",
+      "fee": 1,
+      "registration link": "https://docs.google.com/forms/d/e/1FAlpQLSfkw2vLnBYBv-Yd4qmPF0acVVWq1X-VubWOW3g48y7yZnnfeQ/viewform"
     }
   ]
 }
