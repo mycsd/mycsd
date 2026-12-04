@@ -1,24 +1,6 @@
 {
   "events": [
     {
-      "date": "2026-12-04",
-      "event name": "ALUMNI TALK 26/27: FROM ALUMNI TO STUDENTS",
-      "time": "20:00",
-      "end time": "22:00",
-      "venue": "Cisco Webex",
-      "fee": 1,
-      "registration link": "https://docs.google.com/forms/d/e/1FAIpQLSfFzJ0s_yNUDRl3oLhTjYbSHzNCaBUjLibtyPryjEmKqd7cpA/viewform?pli=1"
-    },
-    {
-      "date": "2026-12-04",
-      "event name": "WEBINAR CANVAVIBE : CREATE BEYOND LIMITS",
-      "time": "20:00",
-      "end time": "22:00",
-      "venue": "Cisco Webex",
-      "fee": 1,
-      "registration link": "https://docs.google.com/forms/d/e/1FAIpQLSe2CoWWU_vW85QhohU3ACnIGeN26nlzEb-TC6HmkRhlCIbVFg/viewform"
-    },
-    {
       "date": "2026-12-05",
       "event name": "HOPE 26/27 WEBINAR 4: SCROLL LESS, SLEEP MORE: EASY STEPS TO TAME SCREEN TIME AND SLEEP DEEPER",
       "time": "20:00",
@@ -71,15 +53,6 @@
       "venue": "WEBEX Meeting",
       "fee": "2 (National CSD)",
       "registration link": "https://forms.gle/njyaymx8Xm9nyKX88"
-    },
-    {
-      "date": "2026-12-04",
-      "event name": "IEEE Online Workshop 1",
-      "time": "20:00",
-      "end time": "22:00",
-      "venue": "Webex",
-      "fee": 1,
-      "registration link": "https://docs.google.com/forms/d/e/1FAIpQLSfkw2vLnBYBv-Yd4qmPF0acVVWq1X-VubW0W3g48y7yZnnfeQ/viewform"
     }
   ]
 }
