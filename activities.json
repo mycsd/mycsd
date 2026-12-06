@@ -53,6 +53,51 @@
       "venue": "Cisco Webex",
       "fee": 2,
       "registration link": "https://docs.google.com/forms/d/e/1FAIpQLSeQfmNAgHhmxwQqcXud0HU-MSNkcWq0cHUgQUEcsXUm5YOeeQ/viewform?usp=dialog"
+    },
+    {
+      "date": "2026-12-12",
+      "event name": "Online Talk From Campus to Classroom: The Untold Stories",
+      "time": "20:00",
+      "end time": "22:00",
+      "venue": "Google meet",
+      "fee": 1,
+      "registration link": "https://docs.google.com/forms/d/e/1FAIpQLSfvjt3tmIdCe_aljmVadOJAXDg6kai7lVmLuBTGfps_V1bDbQ/viewform"
+    },
+    {
+      "date": "2026-12-18",
+      "event name": "Sheets Workshop",
+      "time": "20:00",
+      "end time": "22:00",
+      "venue": "Cisco Webex Meeting",
+      "fee": 1,
+      "registration link": "https://forms.gle/RHiF4DbK8SwhNLXs5"
+    },
+    {
+      "date": "2026-12-24",
+      "event name": "REST IS NOT A REWARD – YOU DESERVE IT!",
+      "time": "20:30",
+      "end time": "22:30",
+      "venue": "Webex Meeting",
+      "fee": 2,
+      "registration link": "https://mrsofficial2627.base44.app/programs/rest-is-not-a-reward-you-deserve-it"
+    },
+    {
+      "date": "2026-12-19",
+      "event name": "RESUME TALK: RESUME GLOW UP! From Paper to Opportunity",
+      "time": "14:30",
+      "end time": "16:00",
+      "venue": "Webex Cisco",
+      "fee": 1,
+      "registration link": "https://forms.gle/gSw8QAskjrVzZvgg7"
+    },
+    {
+      "date": "2026-12-18",
+      "event name": "KUIZ INTEGRITI: JUJUR ITU HEBAT!",
+      "time": "00:00",
+      "end time": "23:59",
+      "venue": "Dalam talian (Google Form)",
+      "fee": 1,
+      "registration link": "https://forms.gle/coQvi96EP4FNMtQh9"
     }
   ]
 }
