@@ -1,6 +1,24 @@
 {
   "events": [
     {
+      "date": "2026-12-07",
+      "event name": "YOU ARE NOT ALONE ONLINE TALK: YOU MATTER: Kesedaran Kesejahteraan Mental dan Sokongan Pelajar",
+      "time": "20:00",
+      "end time": "22:00",
+      "venue": "Cisco Webex",
+      "fee": "2 (Regular CSD)",
+      "registration link": "https://docs.google.com/forms/d/e/1FAIpQLSeQfmNAgHhmxwQqcXud0HU-MSNkcWq0cHUgQUEcsXUm5YOeeQ/viewform?usp=dialog"
+    },
+    {
+      "date": "2026-12-09",
+      "event name": "USMCEC Technical Infographic Workshop 2026/2027",
+      "time": "14:30",
+      "end time": "17:00",
+      "venue": "Online Cisco Webex",
+      "fee": 1,
+      "registration link": "https://docs.google.com/forms/d/e/1FAIpQLSdn_s682BT36cXTqnQ2JGught9-nmBAgOf0jh5Et_pVjuiQuw/viewform"
+    },
+    {
       "date": "2026-12-10",
       "event name": "Technical Video Workshop Registration Form 26/27: Create, Edit & Inspire: Master the Art of Technical Video Making!",
       "time": "20:00",
@@ -8,6 +26,15 @@
       "venue": "Cisco Webex (Online)",
       "fee": 1,
       "registration link": "https://forms.gle/5N2hxssSfgMX9JHx6"
+    },
+    {
+      "date": "2026-12-10",
+      "event name": "SIRI KaSiH: KAUNSELOR SISWA HARMONI BHEPA 2026 - ALONE BUT NOT LONELY: Be a Good Host to Yourself",
+      "time": "20:30",
+      "end time": "21:30",
+      "venue": "WEBEX",
+      "fee": "✨Free",
+      "registration link": "https://bit.ly/4tPKYQ4"
     },
     {
       "date": "2026-12-12",
@@ -28,33 +55,6 @@
       "registration link": "https://forms.gle/Dg5kGgpKJN5rWXUS9"
     },
     {
-      "date": "2026-12-19",
-      "event name": "ONLINE PODCAST: INTEGRITY IN THE WORLD OF TECHNOLOGY",
-      "time": "20:00",
-      "end time": "22:00",
-      "venue": "Cisco Webex",
-      "fee": 1,
-      "registration link": "https://forms.gle/vVPrZwyMT5CdJiJn7"
-    },
-    {
-      "date": "2026-12-30",
-      "event name": "Active Lifestyles and Health Talk",
-      "time": "20:30",
-      "end time": "22:30",
-      "venue": "WEBEX Meeting",
-      "fee": "2 (National CSD)",
-      "registration link": "https://forms.gle/njyaymx8Xm9nyKX88"
-    },
-    {
-      "date": "2026-12-07",
-      "event name": "YOU ARE NOT ALONE ONLINE TALK: YOU MATTER: Kesedaran Kesejahteraan Mental dan Sokongan Pelajar",
-      "time": "20:00",
-      "end time": "22:00",
-      "venue": "Cisco Webex",
-      "fee": "2 (Regular CSD)",
-      "registration link": "https://docs.google.com/forms/d/e/1FAIpQLSeQfmNAgHhmxwQqcXud0HU-MSNkcWq0cHUgQUEcsXUm5YOeeQ/viewform?usp=dialog"
-    },
-    {
       "date": "2026-12-12",
       "event name": "Online Talk From Campus to Classroom: The Untold Stories",
       "time": "20:00",
@@ -71,24 +71,6 @@
       "venue": "Cisco Webex Meeting",
       "fee": 1,
       "registration link": "https://forms.gle/RHiF4DbK8SwhNLXs5"
-    },
-    {
-      "date": "2026-12-24",
-      "event name": "REST IS NOT A REWARD – YOU DESERVE IT!",
-      "time": "20:30",
-      "end time": "22:30",
-      "venue": "Webex Meeting",
-      "fee": 2,
-      "registration link": "https://mrsofficial2627.base44.app/programs/rest-is-not-a-reward-you-deserve-it"
-    },
-    {
-      "date": "2026-12-19",
-      "event name": "RESUME TALK: RESUME GLOW UP! From Paper to Opportunity",
-      "time": "14:30",
-      "end time": "16:00",
-      "venue": "Webex Cisco",
-      "fee": 1,
-      "registration link": "https://forms.gle/gSw8QAskjrVzZvgg7"
     },
     {
       "date": "2026-12-18",
@@ -109,22 +91,22 @@
       "registration link": "https://forms.gle/je8UDPAT7o3Kf8oF6"
     },
     {
-      "date": "2026-12-23",
-      "event name": "Effort vs Outcome: Understanding the Reality of Success",
-      "time": "20:30",
-      "end time": "22:30",
-      "venue": "Microsoft Teams",
+      "date": "2026-12-19",
+      "event name": "ONLINE PODCAST: INTEGRITY IN THE WORLD OF TECHNOLOGY",
+      "time": "20:00",
+      "end time": "22:00",
+      "venue": "Cisco Webex",
       "fee": 1,
-      "registration link": "https://forms.gle/SG3PkfayufYXsm8e6"
+      "registration link": "https://forms.gle/vVPrZwyMT5CdJiJn7"
     },
     {
-      "date": "2026-12-09",
-      "event name": "USMCEC Technical Infographic Workshop 2026/2027",
+      "date": "2026-12-19",
+      "event name": "RESUME TALK: RESUME GLOW UP! From Paper to Opportunity",
       "time": "14:30",
-      "end time": "17:00",
-      "venue": "Online Cisco Webex",
+      "end time": "16:00",
+      "venue": "Webex Cisco",
       "fee": 1,
-      "registration link": "https://docs.google.com/forms/d/e/1FAIpQLSdn_s682BT36cXTqnQ2JGught9-nmBAgOf0jh5Et_pVjuiQuw/viewform"
+      "registration link": "https://forms.gle/gSw8QAskjrVzZvgg7"
     },
     {
       "date": "2026-12-19",
@@ -136,13 +118,31 @@
       "registration link": "https://forms.gle/KqaBy832cxX4xqya7"
     },
     {
-      "date": "2026-12-10",
-      "event name": "SIRI KaSiH: KAUNSELOR SISWA HARMONI BHEPA 2026 - ALONE BUT NOT LONELY: Be a Good Host to Yourself",
+      "date": "2026-12-23",
+      "event name": "Effort vs Outcome: Understanding the Reality of Success",
       "time": "20:30",
-      "end time": "21:30",
-      "venue": "WEBEX",
-      "fee": "✨Free",
-      "registration link": "https://bit.ly/4tPKYQ4"
+      "end time": "22:30",
+      "venue": "Microsoft Teams",
+      "fee": 1,
+      "registration link": "https://forms.gle/SG3PkfayufYXsm8e6"
+    },
+    {
+      "date": "2026-12-24",
+      "event name": "REST IS NOT A REWARD – YOU DESERVE IT!",
+      "time": "20:30",
+      "end time": "22:30",
+      "venue": "Webex Meeting",
+      "fee": 2,
+      "registration link": "https://mrsofficial2627.base44.app/programs/rest-is-not-a-reward-you-deserve-it"
+    },
+    {
+      "date": "2026-12-30",
+      "event name": "Active Lifestyles and Health Talk",
+      "time": "20:30",
+      "end time": "22:30",
+      "venue": "WEBEX Meeting",
+      "fee": "2 (National CSD)",
+      "registration link": "https://forms.gle/njyaymx8Xm9nyKX88"
     }
   ]
 }
