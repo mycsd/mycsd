@@ -143,6 +143,78 @@
       "venue": "WEBEX Meeting",
       "fee": "2 (National CSD)",
       "registration link": "https://forms.gle/njyaymx8Xm9nyKX88"
+    },
+    {
+      "date": "2026-12-17",
+      "event name": "Fuel The Grind: Eating Well As A Busy Student",
+      "time": "20:00",
+      "end time": "22:00",
+      "venue": "Cisco Webex",
+      "fee": 1,
+      "registration link": "https://docs.google.com/forms/d/e/1FAIpQLSen2ZWMabPN6FYvGFmTOJKpm7PtB3GeUssOgQtNmIxGb1T2pA/viewform"
+    },
+    {
+      "date": "2026-12-07",
+      "event name": "EcoQuest: The Sustainability Challenge",
+      "time": "",
+      "end time": "",
+      "venue": "Google Forms",
+      "fee": 1,
+      "registration link": "https://docs.google.com/forms/d/e/1FAIpQLScviN41GN9jXTWckhLxwsoUx2-nVq8_lC6Z62tFzwmllKpOdw/viewform"
+    },
+    {
+      "date": "2026-12-25",
+      "event name": "BICARA HIDAYAH: A Journey Towards Islam",
+      "time": "20:00",
+      "end time": "22:00",
+      "venue": "Online",
+      "fee": 1,
+      "registration link": "https://docs.google.com/forms/d/e/1FAIpQLSf8-lNY7W29VZ2hsuQ1Ed3aPH7MxLgid9w869YUTE3kg5ZMxg/viewform"
+    },
+    {
+      "date": "2026-12-20",
+      "event name": "Integrity Puzzle Challenge 2026",
+      "time": "20:30",
+      "end time": "",
+      "venue": "Webex",
+      "fee": 1,
+      "registration link": "https://forms.gle/xJGqfzSsWxt8Z8fP6"
+    },
+    {
+      "date": "2026-12-20",
+      "event name": "BEYOND THE LABELS: EVERY CHILD DESERVES TO BELONG",
+      "time": "20:00",
+      "end time": "21:00",
+      "venue": "Webex",
+      "fee": 1,
+      "registration link": "https://forms.gle/Pt7PMwoTtLUnq5ib7"
+    },
+    {
+      "date": "2026-12-18",
+      "event name": "LEAD YOURSELF FIRST: FROM SKILLS TO SUCCESS",
+      "time": "20:30",
+      "end time": "22:30",
+      "venue": "Microsoft Teams",
+      "fee": 1,
+      "registration link": "https://docs.google.com/forms/d/e/1FAIpQLSeOxQsIKA7iUomQgQbUbkTeNRAZE7GQtZEy59KhoQej9UODVg/viewform"
+    },
+    {
+      "date": "2026-12-17",
+      "event name": "GEN M³: GENERASI MUDA MUDAH MARAH?",
+      "time": "20:00",
+      "end time": "22:00",
+      "venue": "Cisco Webex",
+      "fee": 1,
+      "registration link": "https://forms.gle/uASbM1FTwn4j3dme7"
+    },
+    {
+      "date": "2026-12-08",
+      "event name": "Food Labels Decoded: Eat Smarter Without Falling for Marketing Tricks",
+      "time": "20:00",
+      "end time": "22:00",
+      "venue": "Webex",
+      "fee": 1,
+      "registration link": "https://forms.gle/iecRCyecRWTQJgMF7"
     }
   ]
 }
