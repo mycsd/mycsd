@@ -1,6 +1,15 @@
 {
   "events": [
     {
+      "date": "2026-12-08",
+      "event name": "Food Labels Decoded: Eat Smarter Without Falling for Marketing Tricks",
+      "time": "20:00",
+      "end time": "22:00",
+      "venue": "Webex",
+      "fee": 1,
+      "registration link": "https://forms.gle/iecRCyecRWTQJgMF7"
+    },
+    {
       "date": "2026-12-09",
       "event name": "USMCEC Technical Infographic Workshop 2026/2027",
       "time": "14:30",
@@ -55,6 +64,24 @@
       "registration link": "https://docs.google.com/forms/d/e/1FAIpQLSfvjt3tmIdCe_aljmVadOJAXDg6kai7lVmLuBTGfps_V1bDbQ/viewform"
     },
     {
+      "date": "2026-12-17",
+      "event name": "Fuel The Grind: Eating Well As A Busy Student",
+      "time": "20:00",
+      "end time": "22:00",
+      "venue": "Cisco Webex",
+      "fee": 1,
+      "registration link": "https://docs.google.com/forms/d/e/1FAIpQLSen2ZWMabPN6FYvGFmTOJKpm7PtB3GeUssOgQtNmIxGb1T2pA/viewform"
+    },
+    {
+      "date": "2026-12-17",
+      "event name": "GEN M³: GENERASI MUDA MUDAH MARAH?",
+      "time": "20:00",
+      "end time": "22:00",
+      "venue": "Cisco Webex",
+      "fee": 1,
+      "registration link": "https://forms.gle/uASbM1FTwn4j3dme7"
+    },
+    {
       "date": "2026-12-18",
       "event name": "Sheets Workshop",
       "time": "20:00",
@@ -65,21 +92,21 @@
     },
     {
       "date": "2026-12-18",
-      "event name": "KUIZ INTEGRITI: JUJUR ITU HEBAT!",
-      "time": "00:00",
-      "end time": "23:59",
-      "venue": "Dalam talian (Google Form)",
-      "fee": 1,
-      "registration link": "https://forms.gle/coQvi96EP4FNMtQh9"
-    },
-    {
-      "date": "2026-12-18",
       "event name": "RESUME TO OFFER LETTER: How to Land & Fast Track Your Dream Internship",
       "time": "20:00",
       "end time": "22:00",
       "venue": "Webex",
       "fee": "2 (便宜)",
       "registration link": "https://forms.gle/je8UDPAT7o3Kf8oF6"
+    },
+    {
+      "date": "2026-12-18",
+      "event name": "LEAD YOURSELF FIRST: FROM SKILLS TO SUCCESS",
+      "time": "20:30",
+      "end time": "22:30",
+      "venue": "Microsoft Teams",
+      "fee": 1,
+      "registration link": "https://docs.google.com/forms/d/e/1FAIpQLSeOxQsIKA7iUomQgQbUbkTeNRAZE7GQtZEy59KhoQej9UODVg/viewform"
     },
     {
       "date": "2026-12-19",
@@ -109,51 +136,6 @@
       "registration link": "https://forms.gle/KqaBy832cxX4xqya7"
     },
     {
-      "date": "2026-12-23",
-      "event name": "Effort vs Outcome: Understanding the Reality of Success",
-      "time": "20:30",
-      "end time": "22:30",
-      "venue": "Microsoft Teams",
-      "fee": 1,
-      "registration link": "https://forms.gle/SG3PkfayufYXsm8e6"
-    },
-    {
-      "date": "2026-12-24",
-      "event name": "REST IS NOT A REWARD – YOU DESERVE IT!",
-      "time": "20:30",
-      "end time": "22:30",
-      "venue": "Webex Meeting",
-      "fee": "2 (便宜)",
-      "registration link": "https://mrsofficial2627.base44.app/programs/rest-is-not-a-reward-you-deserve-it"
-    },
-    {
-      "date": "2026-12-30",
-      "event name": "Active Lifestyles and Health Talk",
-      "time": "20:30",
-      "end time": "22:30",
-      "venue": "WEBEX Meeting",
-      "fee": "2 (National CSD)",
-      "registration link": "https://forms.gle/njyaymx8Xm9nyKX88"
-    },
-    {
-      "date": "2026-12-17",
-      "event name": "Fuel The Grind: Eating Well As A Busy Student",
-      "time": "20:00",
-      "end time": "22:00",
-      "venue": "Cisco Webex",
-      "fee": 1,
-      "registration link": "https://docs.google.com/forms/d/e/1FAIpQLSen2ZWMabPN6FYvGFmTOJKpm7PtB3GeUssOgQtNmIxGb1T2pA/viewform"
-    },
-    {
-      "date": "2026-12-25",
-      "event name": "BICARA HIDAYAH: A Journey Towards Islam",
-      "time": "20:00",
-      "end time": "22:00",
-      "venue": "Online",
-      "fee": 1,
-      "registration link": "https://docs.google.com/forms/d/e/1FAIpQLSf8-lNY7W29VZ2hsuQ1Ed3aPH7MxLgid9w869YUTE3kg5ZMxg/viewform"
-    },
-    {
       "date": "2026-12-20",
       "event name": "Integrity Puzzle Challenge 2026",
       "time": "20:30",
@@ -172,31 +154,40 @@
       "registration link": "https://forms.gle/Pt7PMwoTtLUnq5ib7"
     },
     {
-      "date": "2026-12-18",
-      "event name": "LEAD YOURSELF FIRST: FROM SKILLS TO SUCCESS",
+      "date": "2026-12-23",
+      "event name": "Effort vs Outcome: Understanding the Reality of Success",
       "time": "20:30",
       "end time": "22:30",
       "venue": "Microsoft Teams",
       "fee": 1,
-      "registration link": "https://docs.google.com/forms/d/e/1FAIpQLSeOxQsIKA7iUomQgQbUbkTeNRAZE7GQtZEy59KhoQej9UODVg/viewform"
+      "registration link": "https://forms.gle/SG3PkfayufYXsm8e6"
     },
     {
-      "date": "2026-12-17",
-      "event name": "GEN M³: GENERASI MUDA MUDAH MARAH?",
-      "time": "20:00",
-      "end time": "22:00",
-      "venue": "Cisco Webex",
-      "fee": 1,
-      "registration link": "https://forms.gle/uASbM1FTwn4j3dme7"
+      "date": "2026-12-24",
+      "event name": "REST IS NOT A REWARD – YOU DESERVE IT!",
+      "time": "20:30",
+      "end time": "22:30",
+      "venue": "Webex Meeting",
+      "fee": "2 (便宜)",
+      "registration link": "https://mrsofficial2627.base44.app/programs/rest-is-not-a-reward-you-deserve-it"
     },
     {
-      "date": "2026-12-08",
-      "event name": "Food Labels Decoded: Eat Smarter Without Falling for Marketing Tricks",
+      "date": "2026-12-25",
+      "event name": "BICARA HIDAYAH: A Journey Towards Islam",
       "time": "20:00",
       "end time": "22:00",
-      "venue": "Webex",
+      "venue": "Online",
       "fee": 1,
-      "registration link": "https://forms.gle/iecRCyecRWTQJgMF7"
+      "registration link": "https://docs.google.com/forms/d/e/1FAIpQLSf8-lNY7W29VZ2hsuQ1Ed3aPH7MxLgid9w869YUTE3kg5ZMxg/viewform"
+    },
+    {
+      "date": "2026-12-30",
+      "event name": "Active Lifestyles and Health Talk",
+      "time": "20:30",
+      "end time": "22:30",
+      "venue": "WEBEX Meeting",
+      "fee": "2 (National CSD)",
+      "registration link": "https://forms.gle/njyaymx8Xm9nyKX88"
     }
   ]
 }
