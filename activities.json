@@ -179,6 +179,114 @@
       "venue": "Facebook Live Unit Kaunseling BHEPA USM",
       "fee": "✨Free",
       "registration link": "Walk In"
+    },
+    {
+      "date": "2026-12-12",
+      "event name": "ONLINE TALK THE COURAGE TO BEGIN: DARE TO START, DARE TO GROW",
+      "time": "20:00",
+      "end time": "22:00",
+      "venue": "Webex",
+      "fee": 1,
+      "registration link": "https://docs.google.com/forms/d/e/1FAIpQLSfGrKqRxGNvSnTTpKWV60Nir1vskngGAQgZFdxAxnmEufTEAA/viewform?pli=1&authuser=0"
+    },
+    {
+      "date": "2026-12-12",
+      "event name": "Shark Tank: Engineering Edition",
+      "time": "21:00",
+      "end time": "23:00",
+      "venue": "Cisco WebEx",
+      "fee": 1,
+      "registration link": "https://docs.google.com/forms/d/e/1FAIpQLSfrKnrTIzZY363xqu8RnvHJk44_K1Hyj6fVYcwf2pNGEi_gQg/viewform?pli=1&authuser=0"
+    },
+    {
+      "date": "2026-12-16",
+      "event name": "Mind Your Engineering: Prioritising Mental Health in the Engineering Journey",
+      "time": "20:30",
+      "end time": "22:00",
+      "venue": "Cisco Webex",
+      "fee": 1,
+      "registration link": "https://docs.google.com/forms/d/e/1FAIpQLSfqvDlPKXsD5qB1NqD71XUwS_rSLBAq0tjPYM6prfL8KJ_mzg/viewform"
+    },
+    {
+      "date": "2026-12-17",
+      "event name": "Pendaftaran Kelas Asas Python",
+      "time": "09:00",
+      "end time": "12:00",
+      "venue": "PPKEE, Makmal Mikrokomputer",
+      "fee": "✨Free",
+      "registration link": "https://docs.google.com/forms/d/e/1FAIpQLSdf4bVc2rxEl2Ci7gnYeBnbzidBA8AFAa3LHM3PqcOeOEAUXQ/viewform"
+    },
+    {
+      "date": "2026-12-17",
+      "event name": "TALK THE TALK! | Communicating with Effective Communication Skills",
+      "time": "20:30",
+      "end time": "22:30",
+      "venue": "Microsoft Teams",
+      "fee": 1,
+      "registration link": "https://docs.google.com/forms/d/e/1FAIpQLSelta7H79zHpCRGKmaOunE8kc23qGsB8zTqj4pYFp4-1IGlrA/viewform"
+    },
+    {
+      "date": "2026-12-19",
+      "event name": "ONLINE TALK: YOUTH AS AGENTS OF CHANGE",
+      "time": "20:00",
+      "end time": "22:00",
+      "venue": "Cisco Webex",
+      "fee": 1,
+      "registration link": "https://docs.google.com/forms/d/e/1FAIpQLSf14SYRxFgfRrGMwDorhAy3DWsH5ysDzdsPhPlASgIRun4l7Q/viewform"
+    },
+    {
+      "date": "2026-12-19",
+      "event name": "Launch Your Future: Navigating ACCA Pathways And Opportunities",
+      "time": "20:00",
+      "end time": "21:30",
+      "venue": "Microsoft Teams",
+      "fee": "✨Free",
+      "registration link": "https://docs.google.com/forms/d/e/1FAIpQLSeKWlU4gu2rr6GH_pRMegTwLFnY_B5WxIcCyVze95afX7eqUw/viewform"
+    },
+    {
+      "date": "2026-12-12",
+      "event name": "SukaSkool Founder Sharing Session: The Courage To Begin",
+      "time": "20:00",
+      "end time": "22:00",
+      "venue": "Webex",
+      "fee": 1,
+      "registration link": "https://forms.gle/LjBSTqnxMQ5WFw7r7"
+    },
+    {
+      "date": "2026-12-18",
+      "event name": "ONLINE TALK: LEADERSHIP AND TIME MANAGEMENT",
+      "time": "20:30",
+      "end time": "22:30",
+      "venue": "Microsoft Teams",
+      "fee": 1,
+      "registration link": "https://forms.gle/UD65u1cFeCtU6LpQA"
+    },
+    {
+      "date": "2026-12-15",
+      "event name": "Every Life Matters: Stand Against Cancer",
+      "time": "20:15",
+      "end time": "22:15",
+      "venue": "Microsoft Teams",
+      "fee": 1,
+      "registration link": "https://forms.gle/L7LSDYVHW1AtSuPf9"
+    },
+    {
+      "date": "2026-12-18",
+      "event name": "Money Talks, Integrity Matters",
+      "time": "20:00",
+      "end time": "22:00",
+      "venue": "Webex",
+      "fee": 2,
+      "registration link": "https://docs.google.com/forms/d/e/1FAIpQLSf4kA3eGYTz8N-PRbHNsQFCF_1DettJffT64nAKT-hGhAPoYQ/viewform"
+    },
+    {
+      "date": "2026-12-19",
+      "event name": "PHARMBIZ FUNDRAISING WORKSHOP: BEYOND THE PRESCRIPTION - EXPLORING CAREER, BUSINESS AND LEADERSHIP IN THE PHARMACEUTICAL INDUSTRY",
+      "time": "20:00",
+      "end time": "22:00",
+      "venue": "Cisco Webex",
+      "fee": 1,
+      "registration link": "https://forms.gle/6tPYAB9F8525mQhX8"
     }
   ]
 }
