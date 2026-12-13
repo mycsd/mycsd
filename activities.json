@@ -1,166 +1,22 @@
 {
   "events": [
     {
-      "date": "2026-12-12",
-      "event name": "BEYOND TECHNICAL SKILLS: ESSENTIAL SOFT SKILLS FOR FUTURE ENGINEERS",
-      "time": "10:00",
-      "end time": "12:00",
-      "venue": "Cisco Webex",
-      "fee": "2(贵)",
-      "registration link": "https://forms.gle/Dg5kGgpKJN5rWXUS9"
-    },
-    {
-      "date": "2026-12-12",
-      "event name": "Online Talk From Campus to Classroom: The Untold Stories",
-      "time": "20:00",
-      "end time": "22:00",
-      "venue": "Google meet",
-      "fee": 1,
-      "registration link": "https://docs.google.com/forms/d/e/1FAIpQLSfvjt3tmIdCe_aljmVadOJAXDg6kai7lVmLuBTGfps_V1bDbQ/viewform"
-    },
-    {
-      "date": "2026-12-17",
-      "event name": "Fuel The Grind: Eating Well As A Busy Student",
-      "time": "20:00",
-      "end time": "22:00",
-      "venue": "Cisco Webex",
-      "fee": 1,
-      "registration link": "https://docs.google.com/forms/d/e/1FAIpQLSen2ZWMabPN6FYvGFmTOJKpm7PtB3GeUssOgQtNmIxGb1T2pA/viewform"
-    },
-    {
-      "date": "2026-12-17",
-      "event name": "GEN M³: GENERASI MUDA MUDAH MARAH?",
-      "time": "20:00",
-      "end time": "22:00",
-      "venue": "Cisco Webex",
-      "fee": 1,
-      "registration link": "https://forms.gle/uASbM1FTwn4j3dme7"
-    },
-    {
-      "date": "2026-12-18",
-      "event name": "Sheets Workshop",
-      "time": "20:00",
-      "end time": "22:00",
-      "venue": "Cisco Webex Meeting",
-      "fee": 1,
-      "registration link": "https://forms.gle/RHiF4DbK8SwhNLXs5"
-    },
-    {
-      "date": "2026-12-18",
-      "event name": "RESUME TO OFFER LETTER: How to Land & Fast Track Your Dream Internship",
-      "time": "20:00",
-      "end time": "22:00",
-      "venue": "Webex",
-      "fee": "2 (International CSD)",
-      "registration link": "https://forms.gle/je8UDPAT7o3Kf8oF6"
-    },
-    {
-      "date": "2026-12-18",
-      "event name": "LEAD YOURSELF FIRST: FROM SKILLS TO SUCCESS",
-      "time": "20:30",
-      "end time": "22:30",
-      "venue": "Microsoft Teams",
-      "fee": 1,
-      "registration link": "https://docs.google.com/forms/d/e/1FAIpQLSeOxQsIKA7iUomQgQbUbkTeNRAZE7GQtZEy59KhoQej9UODVg/viewform"
-    },
-    {
-      "date": "2026-12-19",
-      "event name": "ONLINE PODCAST: INTEGRITY IN THE WORLD OF TECHNOLOGY",
-      "time": "20:00",
-      "end time": "22:00",
-      "venue": "Cisco Webex",
-      "fee": 1,
-      "registration link": "https://forms.gle/vVPrZwyMT5CdJiJn7"
-    },
-    {
-      "date": "2026-12-19",
-      "event name": "RESUME TALK: RESUME GLOW UP! From Paper to Opportunity",
-      "time": "14:30",
-      "end time": "16:00",
-      "venue": "Webex Cisco",
-      "fee": 1,
-      "registration link": "https://forms.gle/gSw8QAskjrVzZvgg7"
-    },
-    {
-      "date": "2026-12-19",
-      "event name": "Balance Your Life: Study And Create",
+      "date": "2026-12-15",
+      "event name": "Every Life Matters: Stand Against Cancer",
       "time": "20:15",
       "end time": "22:15",
       "venue": "Microsoft Teams",
       "fee": 1,
-      "registration link": "https://forms.gle/KqaBy832cxX4xqya7"
+      "registration link": "https://forms.gle/L7LSDYVHW1AtSuPf9"
     },
     {
-      "date": "2026-12-20",
-      "event name": "Integrity Puzzle Challenge 2026",
-      "time": "20:30",
-      "end time": "",
-      "venue": "Webex",
-      "fee": 1,
-      "registration link": "https://forms.gle/xJGqfzSsWxt8Z8fP6"
-    },
-    {
-      "date": "2026-12-20",
-      "event name": "BEYOND THE LABELS: EVERY CHILD DESERVES TO BELONG",
-      "time": "20:00",
-      "end time": "21:00",
-      "venue": "Webex",
-      "fee": 1,
-      "registration link": "https://forms.gle/Pt7PMwoTtLUnq5ib7"
-    },
-    {
-      "date": "2026-12-23",
-      "event name": "Effort vs Outcome: Understanding the Reality of Success",
-      "time": "20:30",
-      "end time": "22:30",
-      "venue": "Microsoft Teams",
-      "fee": 1,
-      "registration link": "https://forms.gle/SG3PkfayufYXsm8e6"
-    },
-    {
-      "date": "2026-12-24",
-      "event name": "REST IS NOT A REWARD – YOU DESERVE IT!",
-      "time": "20:30",
-      "end time": "22:30",
-      "venue": "Webex Meeting",
-      "fee": "2 (National CSD)",
-      "registration link": "https://mrsofficial2627.base44.app/programs/rest-is-not-a-reward-you-deserve-it"
-    },
-    {
-      "date": "2026-12-25",
-      "event name": "BICARA HIDAYAH: A Journey Towards Islam",
-      "time": "20:00",
-      "end time": "22:00",
-      "venue": "Online",
-      "fee": 1,
-      "registration link": "https://docs.google.com/forms/d/e/1FAIpQLSf8-lNY7W29VZ2hsuQ1Ed3aPH7MxLgid9w869YUTE3kg5ZMxg/viewform"
-    },
-    {
-      "date": "2026-12-30",
-      "event name": "Active Lifestyles and Health Talk",
-      "time": "20:30",
-      "end time": "22:30",
-      "venue": "WEBEX Meeting",
-      "fee": "2 (National CSD)",
-      "registration link": "https://forms.gle/njyaymx8Xm9nyKX88"
-    },
-    {
-      "date": "2026-12-12",
-      "event name": "ONLINE TALK THE COURAGE TO BEGIN: DARE TO START, DARE TO GROW",
-      "time": "20:00",
-      "end time": "22:00",
-      "venue": "Webex",
-      "fee": 1,
-      "registration link": "https://docs.google.com/forms/d/e/1FAIpQLSfGrKqRxGNvSnTTpKWV60Nir1vskngGAQgZFdxAxnmEufTEAA/viewform?pli=1&authuser=0"
-    },
-    {
-      "date": "2026-12-12",
-      "event name": "Shark Tank: Engineering Edition",
-      "time": "21:00",
-      "end time": "23:00",
-      "venue": "Cisco WebEx",
-      "fee": 1,
-      "registration link": "https://docs.google.com/forms/d/e/1FAIpQLSfrKnrTIzZY363xqu8RnvHJk44_K1Hyj6fVYcwf2pNGEi_gQg/viewform?pli=1&authuser=0"
+      "date": "2026-12-16",
+      "event name": "CV WORKSHOP: Master Your CV and Join Us Now!",
+      "time": "17:00",
+      "end time": "18:30",
+      "venue": "Live session",
+      "fee": "✨Free",
+      "registration link": "https://forms.gle/nodtb6mCaKH5essc7"
     },
     {
       "date": "2026-12-16",
@@ -182,12 +38,129 @@
     },
     {
       "date": "2026-12-17",
+      "event name": "Christmas Night: Joy to the World: The Gift of Grace",
+      "time": "20:00",
+      "end time": "22:00",
+      "venue": "Puma Hall",
+      "fee": "✨Free",
+      "registration link": "https://forms.gle/BS2FUCLZggctnqw16"
+    },
+    {
+      "date": "2026-12-17",
+      "event name": "Fuel The Grind: Eating Well As A Busy Student",
+      "time": "20:00",
+      "end time": "22:00",
+      "venue": "Cisco Webex",
+      "fee": 1,
+      "registration link": "https://docs.google.com/forms/d/e/1FAIpQLSen2ZWMabPN6FYvGFmTOJKpm7PtB3GeUssOgQtNmIxGb1T2pA/viewform"
+    },
+    {
+      "date": "2026-12-17",
+      "event name": "GEN M³: GENERASI MUDA MUDAH MARAH?",
+      "time": "20:00",
+      "end time": "22:00",
+      "venue": "Cisco Webex",
+      "fee": 1,
+      "registration link": "https://forms.gle/uASbM1FTwn4j3dme7"
+    },
+    {
+      "date": "2026-12-17",
       "event name": "TALK THE TALK! | Communicating with Effective Communication Skills",
       "time": "20:30",
       "end time": "22:30",
       "venue": "Microsoft Teams",
       "fee": 1,
       "registration link": "https://docs.google.com/forms/d/e/1FAIpQLSelta7H79zHpCRGKmaOunE8kc23qGsB8zTqj4pYFp4-1IGlrA/viewform"
+    },
+    {
+      "date": "2026-12-18",
+      "event name": "Money Talks, Integrity Matters",
+      "time": "20:00",
+      "end time": "22:00",
+      "venue": "Webex",
+      "fee": "2 (National CSD)",
+      "registration link": "https://docs.google.com/forms/d/e/1FAIpQLSf4kA3eGYTz8N-PRbHNsQFCF_1DettJffT64nAKT-hGhAPoYQ/viewform"
+    },
+    {
+      "date": "2026-12-18",
+      "event name": "RESUME TO OFFER LETTER: How to Land & Fast Track Your Dream Internship",
+      "time": "20:00",
+      "end time": "22:00",
+      "venue": "Webex",
+      "fee": "2 (International CSD)",
+      "registration link": "https://forms.gle/je8UDPAT7o3Kf8oF6"
+    },
+    {
+      "date": "2026-12-18",
+      "event name": "Sheets Workshop",
+      "time": "20:00",
+      "end time": "22:00",
+      "venue": "Cisco Webex Meeting",
+      "fee": 1,
+      "registration link": "https://forms.gle/RHiF4DbK8SwhNLXs5"
+    },
+    {
+      "date": "2026-12-18",
+      "event name": "LEAD YOURSELF FIRST: FROM SKILLS TO SUCCESS",
+      "time": "20:30",
+      "end time": "22:30",
+      "venue": "Microsoft Teams",
+      "fee": 1,
+      "registration link": "https://docs.google.com/forms/d/e/1FAIpQLSeOxQsIKA7iUomQgQbUbkTeNRAZE7GQtZEy59KhoQej9UODVg/viewform"
+    },
+    {
+      "date": "2026-12-18",
+      "event name": "ONLINE TALK: LEADERSHIP AND TIME MANAGEMENT",
+      "time": "20:30",
+      "end time": "22:30",
+      "venue": "Microsoft Teams",
+      "fee": 1,
+      "registration link": "https://forms.gle/UD65u1cFeCtU6LpQA"
+    },
+    {
+      "date": "2026-12-19",
+      "event name": "Online Talk: Master Your Time, Own Your Life",
+      "time": "14:00",
+      "end time": "16:30",
+      "venue": "Google Meet",
+      "fee": 1,
+      "registration link": "https://forms.gle/NPYmfdGNHt9CeFji6"
+    },
+    {
+      "date": "2026-12-19",
+      "event name": "RESUME TALK: RESUME GLOW UP! From Paper to Opportunity",
+      "time": "14:30",
+      "end time": "16:00",
+      "venue": "Webex Cisco",
+      "fee": 1,
+      "registration link": "https://forms.gle/gSw8QAskjrVzZvgg7"
+    },
+    {
+      "date": "2026-12-19",
+      "event name": "Launch Your Future: Navigating ACCA Pathways And Opportunities",
+      "time": "20:00",
+      "end time": "21:30",
+      "venue": "Microsoft Teams",
+      "fee": "✨Free",
+      "registration link": "https://docs.google.com/forms/d/e/1FAIpQLSeKWlU4gu2rr6GH_pRMegTwLFnY_B5WxIcCyVze95afX7eqUw/viewform"
+    },
+    {
+      "date": "2026-12-19",
+      "event name": "ONLINE PODCAST: INTEGRITY IN THE WORLD OF TECHNOLOGY",
+      "time": "20:00",
+      "end time": "22:00",
+      "venue": "Cisco Webex",
+      "fee": 1,
+      "registration link": "https://forms.gle/vVPrZwyMT5CdJiJn7"
+    },
+    {
+      "date": "2026-12-19",
+      "event name": "ONLINE TALK THE INNER CHAMPION 2.0",
+      "time": "20:00",
+      "end time": "23:00",
+      "venue": "CISCO WEBEX",
+      "fee": "2 (National CSD)",
+      "registration link": "https://forms.gle/L58sYN8drjUaHLbY8"
     },
     {
       "date": "2026-12-19",
@@ -200,42 +173,6 @@
     },
     {
       "date": "2026-12-19",
-      "event name": "Launch Your Future: Navigating ACCA Pathways And Opportunities",
-      "time": "20:00",
-      "end time": "21:30",
-      "venue": "Microsoft Teams",
-      "fee": "✨Free",
-      "registration link": "https://docs.google.com/forms/d/e/1FAIpQLSeKWlU4gu2rr6GH_pRMegTwLFnY_B5WxIcCyVze95afX7eqUw/viewform"
-    },
-    {
-      "date": "2026-12-18",
-      "event name": "ONLINE TALK: LEADERSHIP AND TIME MANAGEMENT",
-      "time": "20:30",
-      "end time": "22:30",
-      "venue": "Microsoft Teams",
-      "fee": 1,
-      "registration link": "https://forms.gle/UD65u1cFeCtU6LpQA"
-    },
-    {
-      "date": "2026-12-15",
-      "event name": "Every Life Matters: Stand Against Cancer",
-      "time": "20:15",
-      "end time": "22:15",
-      "venue": "Microsoft Teams",
-      "fee": 1,
-      "registration link": "https://forms.gle/L7LSDYVHW1AtSuPf9"
-    },
-    {
-      "date": "2026-12-18",
-      "event name": "Money Talks, Integrity Matters",
-      "time": "20:00",
-      "end time": "22:00",
-      "venue": "Webex",
-      "fee": "2 (National CSD)",
-      "registration link": "https://docs.google.com/forms/d/e/1FAIpQLSf4kA3eGYTz8N-PRbHNsQFCF_1DettJffT64nAKT-hGhAPoYQ/viewform"
-    },
-    {
-      "date": "2026-12-19",
       "event name": "PHARMBIZ FUNDRAISING WORKSHOP: BEYOND THE PRESCRIPTION - EXPLORING CAREER, BUSINESS AND LEADERSHIP IN THE PHARMACEUTICAL INDUSTRY",
       "time": "20:00",
       "end time": "22:00",
@@ -244,31 +181,31 @@
       "registration link": "https://forms.gle/6tPYAB9F8525mQhX8"
     },
     {
-      "date": "2026-12-17",
-      "event name": "Christmas Night: Joy to the World: The Gift of Grace",
-      "time": "20:00",
-      "end time": "22:00",
-      "venue": "Puma Hall",
-      "fee": "✨Free",
-      "registration link": "https://forms.gle/BS2FUCLZggctnqw16"
-    },
-    {
-      "date": "2026-12-26",
-      "event name": "BENGKEL PANTUN & SIMULASI PERTANDINGAN USM X UUM",
-      "time": "08:00",
-      "end time": "14:00",
-      "venue": "Webex / Bilik Pertubuhan Pelajar, KOMCA",
-      "fee": "✨Free",
-      "registration link": "https://forms.gle/ppnxNUZcP95jcvcv6"
-    },
-    {
       "date": "2026-12-19",
-      "event name": "ONLINE TALK THE INNER CHAMPION 2.0",
+      "event name": "Balance Your Life: Study And Create",
+      "time": "20:15",
+      "end time": "22:15",
+      "venue": "Microsoft Teams",
+      "fee": 1,
+      "registration link": "https://forms.gle/KqaBy832cxX4xqya7"
+    },
+    {
+      "date": "2026-12-20",
+      "event name": "BEYOND THE LABELS: EVERY CHILD DESERVES TO BELONG",
       "time": "20:00",
-      "end time": "23:00",
-      "venue": "CISCO WEBEX",
-      "fee": "2 (National CSD)",
-      "registration link": "https://forms.gle/L58sYN8drjUaHLbY8"
+      "end time": "21:00",
+      "venue": "Webex",
+      "fee": 1,
+      "registration link": "https://forms.gle/Pt7PMwoTtLUnq5ib7"
+    },
+    {
+      "date": "2026-12-20",
+      "event name": "Integrity Puzzle Challenge 2026",
+      "time": "20:30",
+      "end time": "",
+      "venue": "Webex",
+      "fee": 1,
+      "registration link": "https://forms.gle/xJGqfzSsWxt8Z8fP6"
     },
     {
       "date": "2026-12-21",
@@ -298,22 +235,58 @@
       "registration link": "https://forms.gle/KhXyxUJxifBM8aaN7"
     },
     {
-      "date": "2026-12-19",
-      "event name": "Online Talk: Master Your Time, Own Your Life",
-      "time": "14:00",
-      "end time": "16:30",
-      "venue": "Google Meet",
+      "date": "2026-12-23",
+      "event name": "Effort vs Outcome: Understanding the Reality of Success",
+      "time": "20:30",
+      "end time": "22:30",
+      "venue": "Microsoft Teams",
       "fee": 1,
-      "registration link": "https://forms.gle/NPYmfdGNHt9CeFji6"
+      "registration link": "https://forms.gle/SG3PkfayufYXsm8e6"
     },
     {
-      "date": "2026-12-16",
-      "event name": "CV WORKSHOP: Master Your CV and Join Us Now!",
-      "time": "17:00",
-      "end time": "18:30",
-      "venue": "Live session",
+      "date": "2026-12-24",
+      "event name": "REST IS NOT A REWARD – YOU DESERVE IT!",
+      "time": "20:30",
+      "end time": "22:30",
+      "venue": "Webex Meeting",
+      "fee": "2 (National CSD)",
+      "registration link": "https://mrsofficial2627.base44.app/programs/rest-is-not-a-reward-you-deserve-it"
+    },
+    {
+      "date": "2026-12-25",
+      "event name": "BICARA HIDAYAH: A Journey Towards Islam",
+      "time": "20:00",
+      "end time": "22:00",
+      "venue": "Online",
+      "fee": 1,
+      "registration link": "https://docs.google.com/forms/d/e/1FAIpQLSf8-lNY7W29VZ2hsuQ1Ed3aPH7MxLgid9w869YUTE3kg5ZMxg/viewform"
+    },
+    {
+      "date": "2026-12-26",
+      "event name": "BENGKEL PANTUN & SIMULASI PERTANDINGAN USM X UUM",
+      "time": "08:00",
+      "end time": "14:00",
+      "venue": "Webex / Bilik Pertubuhan Pelajar, KOMCA",
       "fee": "✨Free",
-      "registration link": "https://forms.gle/nodtb6mCaKH5essc7"
+      "registration link": "https://forms.gle/ppnxNUZcP95jcvcv6"
+    },
+    {
+      "date": "2026-12-30",
+      "event name": "Active Lifestyles and Health Talk",
+      "time": "20:30",
+      "end time": "22:30",
+      "venue": "WEBEX Meeting",
+      "fee": "2 (National CSD)",
+      "registration link": "https://forms.gle/njyaymx8Xm9nyKX88"
+    },
+    {
+      "date": "2026-12-13",
+      "event name": "Together Paw By Paw 4.0",
+      "time": "13:00",
+      "end time": "21:00",
+      "venue": "Cafe Jaya, USM KKTSS, Nibong Tebal",
+      "fee": "✨Free",
+      "registration link": "https://docs.google.com/forms/d/e/1FAIpQLSfgugLNCciGNw8Zmykm9mJZnmBe_J1oDTiBmk0LqkTAE2MJrw/viewform?usp=dialog"
     }
   ]
 }
