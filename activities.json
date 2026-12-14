@@ -332,6 +332,15 @@
       "venue": "Cisco Webex",
       "fee": "✨Free",
       "registration link": "https://docs.google.com/forms/d/e/1FAIpQLScPGo6lQH6HLZmbN01bfFYHICnM2XYxV_Q-IRwi86LE-xdAMQ/viewform"
+    },
+    {
+      "date": "2027-01-01",
+      "event name": "SPEAK WITH CONFIDENCE: TIPS FOR EFFECTIVE PRESENTATIONS",
+      "time": "20:15",
+      "end time": "22:15",
+      "venue": "Cisco Webex",
+      "fee": 1,
+      "registration link": "https://forms.gle/cfVyCsfDbqAjLiUL7"
     }
   ]
 }
