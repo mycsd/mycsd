@@ -298,24 +298,6 @@
       "registration link": "https://forms.gle/oBmCcxJ7ZzzMNyTn8"
     },
     {
-      "date": "2026-12-14",
-      "event name": "Halal Matters: What You Need to Know",
-      "time": "20:00",
-      "end time": "22:00",
-      "venue": "Webex Online",
-      "fee": "2 (National CSD)",
-      "registration link": "https://docs.google.com/forms/d/e/1FAIpQLSeQaTh9IUXhphBrNYIg-gzCuO7D7CZRoeZQH94lB_-fQv2GRQ/viewform?pli=1"
-    },
-    {
-      "date": "2026-12-14",
-      "event name": "ONLINE PODCAST: INTEGRITY IN THE WORLD OF TECHNOLOGY",
-      "time": "20:00",
-      "end time": "22:00",
-      "venue": "Cisco Webex",
-      "fee": 1,
-      "registration link": "https://forms.gle/vVPrZwyMT5CdJiJn7"
-    },
-    {
       "date": "2026-12-19",
       "event name": "UNLEARN THE INSECURITY: “AKU TAK KURANG, AKU CUMA BERBEZA”",
       "time": "20:30",
@@ -350,6 +332,15 @@
       "venue": "DK10",
       "fee": "✨Free",
       "registration link": "https://docs.google.com/forms/d/e/1FAIpQLSdfvSZgb8sbwLPhCbIIrdfrub0sNk0hJj476yas3OxkR1xkHA/viewform"
+    },
+    {
+      "date": "2026-12-16",
+      "event name": "CV WORKSHOP",
+      "time": "17:00",
+      "end time": "18:30",
+      "venue": "Cisco Webex",
+      "fee": "✨Free",
+      "registration link": "Walk In"
     }
   ]
 }
