@@ -332,6 +332,15 @@
       "venue": "Webex",
       "fee": 1,
       "registration link": "https://docs.google.com/forms/d/e/1FAIpQLSchXqEb3mePCsIb3po5q-8EmbX9K1Dwa1HUF4RBpo3BlQjlRQ/viewform?usp=send_form"
+    },
+    {
+      "date": "2026-12-21",
+      "event name": "MIND YOUR ENGINEERING",
+      "time": "20:30",
+      "end time": "22:00",
+      "venue": "Webex",
+      "fee": 1,
+      "registration link": "Walk In"
     }
   ]
 }
