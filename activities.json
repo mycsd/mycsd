@@ -323,6 +323,15 @@
       "venue": "Webex",
       "fee": "✨Free",
       "registration link": "https://usm-cmr.webex.com/wbxmjs/joinservice/sites/usm-cmr/meeting/download/302343b5c59a4db3b847796452ff9fb7?MTID=m3d6f31226ed4d44c1ff52ddecedfb1f3#noRefresh"
+    },
+    {
+      "date": "2026-12-18",
+      "event name": "IEEE 26/27 Online Workshop 2: Computer Vision Workshop with Python",
+      "time": "20:00",
+      "end time": "22:00",
+      "venue": "Webex",
+      "fee": 1,
+      "registration link": "https://docs.google.com/forms/d/e/1FAIpQLSchXqEb3mePCsIb3po5q-8EmbX9K1Dwa1HUF4RBpo3BlQjlRQ/viewform?usp=send_form"
     }
   ]
 }
