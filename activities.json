@@ -305,6 +305,15 @@
       "venue": "Webex",
       "fee": 1,
       "registration link": "https://docs.google.com/forms/d/e/1FAIpQLSchXqEb3mePCsIb3po5q-8EmbX9K1Dwa1HUF4RBpo3BlQjlRQ/viewform?usp=send_form"
+    },
+    {
+      "date": "2026-12-18",
+      "event name": "ONLINE TALK THE PRICE OF VICTORY",
+      "time": "20:00",
+      "end time": "22:00",
+      "venue": "Cisco Webex",
+      "fee": "✨Free (National CSD)",
+      "registration link": "https://forms.gle/WKJsmWh7AJpny7kv7"
     }
   ]
 }
