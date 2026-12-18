@@ -269,6 +269,15 @@
       "venue": "Cisco Webex",
       "fee": "3 (National CSD)",
       "registration link": "https://forms.gle/WKJsmWh7AJpny7kv7"
+    },
+    {
+      "date": "2026-12-19",
+      "event name": "UNLEARN THE INSECURITY",
+      "time": "20:30",
+      "end time": "22:30",
+      "venue": "Microsoft Teams",
+      "fee": 1,
+      "registration link": "https://docs.google.com/forms/d/e/1FAIpQLSfvrIOzKlgBoaUNSQWE8baref6NGzAlYUuMd3QLd1siXR84gg/viewform?usp=sharing"
     }
   ]
 }
