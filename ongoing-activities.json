@@ -70,5 +70,14 @@
         "venue": "Online (Google Form)",
         "fee": "RM2 (National CSD)",
         "registration link": "https://forms.gle/wttYAqS7D6v5BEJC8"
+    },
+    {
+        "activity name": "Paws & Promises : Beyond the Paw Print",
+        "start_date": "2026-12-01",
+        "end_date": "2027-01-01",
+        "time": null,
+        "venue": "Google Forms",
+        "fee": "RM1",
+        "registration link": "https://forms.gle/W2WLLENycXWMufDz6"
     }
 ]
