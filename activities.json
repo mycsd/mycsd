@@ -89,6 +89,15 @@
       "venue": "Cisco Webex",
       "fee": 1,
       "registration link": "https://docs.google.com/forms/d/e/1FAIpQLSelhMDLKaFGLd1AuqonEhwP-h58oIPKj-O5LageUGf5G6Qr0Q/viewform"
+    },
+    {
+      "date": "2027-01-04",
+      "event name": "MIND OVER STRESS",
+      "time": "20:30",
+      "end time": "22:30",
+      "venue": "Online Webex",
+      "fee": 1,
+      "registration link": "https://docs.google.com/forms/d/e/1FAIpQLScHP8GbMy3uI4_EzLuXW-Nwxidg66VJXxWzrYPs0qttP-xxQQ/viewform"
     }
   ]
 }
