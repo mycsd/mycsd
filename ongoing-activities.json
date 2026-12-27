@@ -79,5 +79,32 @@
         "venue": "Google Forms",
         "fee": "RM1",
         "registration link": "https://forms.gle/W2WLLENycXWMufDz6"
+    },
+    {
+        "activity name": "BEATS, BOTS & VIRAL HITS: THE MODERN MUSIC TRIVIA",
+        "start_date": "2026-12-06",
+        "end_date": "2027-01-03",
+        "time": null,
+        "venue": "Google Form",
+        "fee": "RM2 (National CSD)",
+        "registration link": "https://docs.google.com/forms/d/e/1FAIpQLScKJHnSc857U3dKRLC2c0p4SP54KeO7nHEra1WVb1fLDYwsng/viewform?usp=publish-editor"
+    },
+    {
+        "activity name": "F1 BRAINRACE CHALLENGE",
+        "start_date": "2026-12-28",
+        "end_date": "2027-01-01",
+        "time": null,
+        "venue": "Google Form",
+        "fee": "RM1",
+        "registration link": "https://docs.google.com/forms/d/e/1FAIpQLSegQ3iWWPS-Be1aZW3fgUCxk6_C_vbC4t9tymVn_bdhIBrhQg/viewform?usp=header"
+    },
+    {
+        "activity name": "GLOBAL CAR BRAND TRIVIA",
+        "start_date": "2026-12-25",
+        "end_date": "2027-01-25",
+        "time": null,
+        "venue": "Online",
+        "fee": "RM2 (National CSD)",
+        "registration link": "https://forms.gle/EbRy377q4ZjEX6mh6"
     }
 ]
