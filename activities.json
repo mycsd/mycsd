@@ -170,6 +170,15 @@
       "venue": "Cisco Webex",
       "fee": "2 (International CSD)",
       "registration link": "https://tinyurl.com/3wpc4z92"
+    },
+    {
+      "date": "2027-01-05",
+      "event name": "MORE THAN SURVIVING: LEARNING TO LIVE, NOT JUST ENDURE",
+      "time": "20:00",
+      "end time": "22:00",
+      "venue": "Microsoft Teams",
+      "fee": 1,
+      "registration link": "https://forms.gle/kUpFvYxTaWQHSbTd6"
     }
   ]
 }
