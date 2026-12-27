@@ -96,7 +96,7 @@
       "time": "20:00",
       "end time": "22:00",
       "venue": "Cisco Webex",
-      "fee": "✨Free",
+      "fee": 1,
       "registration link": "https://docs.google.com/forms/d/e/1FAIpQLScnfV5Cntx9RpL4oPRJJ5NsgpN90u3UZOA5BIC_0zfRmfnpdA/viewform"
     },
     {
@@ -114,7 +114,7 @@
       "time": "20:00",
       "end time": "22:00",
       "venue": "Webex",
-      "fee": "✨Free",
+      "fee": 1,
       "registration link": "https://forms.gle/ShX14zLcDduw5nAU6"
     },
     {
@@ -132,7 +132,7 @@
       "time": "20:30",
       "end time": "22:30",
       "venue": "Microsoft Teams",
-      "fee": "✨Free",
+      "fee": 1,
       "registration link": "https://forms.gle/6atca68nEvLu4zPi6"
     },
     {
