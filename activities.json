@@ -89,6 +89,87 @@
       "venue": "Online Webex",
       "fee": 1,
       "registration link": "https://docs.google.com/forms/d/e/1FAIpQLScHP8GbMy3uI4_EzLuXW-Nwxidg66VJXxWzrYPs0qttP-xxQQ/viewform"
+    },
+    {
+      "date": "2027-01-04",
+      "event name": "FROM SAVINGS TO INVESTMENT: MAKE YOUR MONEY WORK FOR YOU",
+      "time": "20:00",
+      "end time": "22:00",
+      "venue": "Cisco Webex",
+      "fee": "✨Free",
+      "registration link": "https://docs.google.com/forms/d/e/1FAIpQLScnfV5Cntx9RpL4oPRJJ5NsgpN90u3UZOA5BIC_0zfRmfnpdA/viewform"
+    },
+    {
+      "date": "2027-01-04",
+      "event name": "OTS 1 – TAKING OFF: AN AEROSPACE ENGINEER’S CAREER JOURNEY",
+      "time": "20:00",
+      "end time": "22:00",
+      "venue": "Webex",
+      "fee": "2 (National CSD)",
+      "registration link": "https://forms.gle/DouY8k2zBWvoXjbr5"
+    },
+    {
+      "date": "2027-01-04",
+      "event name": "Bukan Gagal, Cuma Berbeza Jalan",
+      "time": "20:00",
+      "end time": "22:00",
+      "venue": "Webex",
+      "fee": "✨Free",
+      "registration link": "https://forms.gle/ShX14zLcDduw5nAU6"
+    },
+    {
+      "date": "2027-01-15",
+      "event name": "EPISODE 3: THE PLANET IS NOT SOMEONE ELSE'S RESPONSIBILITY",
+      "time": "20:00",
+      "end time": "22:00",
+      "venue": "Webex",
+      "fee": 1,
+      "registration link": "https://tinyurl.com/SSI2627-EU3-Register"
+    },
+    {
+      "date": "2027-01-11",
+      "event name": "BICARA FEMINISME : MELANGKAUI STEREOTAIP",
+      "time": "20:30",
+      "end time": "22:30",
+      "venue": "Microsoft Teams",
+      "fee": "✨Free",
+      "registration link": "https://forms.gle/6atca68nEvLu4zPi6"
+    },
+    {
+      "date": "2026-12-29",
+      "event name": "Online Talk: From Campus To Corporate: Build Your Personal Branding",
+      "time": "20:00",
+      "end time": "22:00",
+      "venue": "Google Meet",
+      "fee": 1,
+      "registration link": "https://forms.gle/An8xYozG9xXcbu9m7"
+    },
+    {
+      "date": "2027-01-06",
+      "event name": "PROGRAM ONLINE: MAHASISWA BERINTEGRITI, KAMPUS BERKUALITI",
+      "time": "20:00",
+      "end time": "22:00",
+      "venue": "Cisco Webex",
+      "fee": 1,
+      "registration link": "https://forms.gle/carEYB6Ua2tvbgJQ6"
+    },
+    {
+      "date": "2027-01-08",
+      "event name": "ONLINE TALK: PROJEK POKET KEBAL",
+      "time": "20:30",
+      "end time": "22:30",
+      "venue": "Cisco Webex",
+      "fee": "2 (International CSD)",
+      "registration link": "https://docs.google.com/forms/d/e/1FAIpQLScAv8a_uKRKssjRokKCpp4rizJGD5dbldCECngSj2sr7JS9iw/viewform?usp=dialog"
+    },
+    {
+      "date": "2026-12-29",
+      "event name": "WORLD LAP: The Race Against Cancer",
+      "time": "20:00",
+      "end time": "22:00",
+      "venue": "Cisco Webex",
+      "fee": "2 (International CSD)",
+      "registration link": "https://tinyurl.com/3wpc4z92"
     }
   ]
 }
